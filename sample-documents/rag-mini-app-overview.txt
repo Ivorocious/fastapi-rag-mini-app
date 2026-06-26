@@ -1,0 +1,4 @@
+The FastAPI RAG Mini-App lets users upload text or markdown documents.
+It splits documents into overlapping chunks, embeds each chunk with Gemini,
+stores vectors in Chroma, retrieves relevant chunks for a question, and
+generates a grounded answer with numbered source citations.
